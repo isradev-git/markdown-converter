@@ -1,0 +1,11 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Archivos compilados de Python (basura)
+__pycache__/
+*.pyc
+
+# Carpetas de datos (Opcional: Si no quieres subir los HTML o MDs generados)
+# html_input/
+# md_output/
