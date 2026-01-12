@@ -1,6 +1,6 @@
 ---
 title: "Roadmap 2026: Mis propósitos como desarrollador (DevOps, Apps y Bienestar)"
-date: 2026-01-09
+date: 2026-01-12
 draft: false
 ---
 
